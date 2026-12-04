@@ -442,7 +442,7 @@ FLOORS = [
     ('6', 'LAB', 'Browser extensions and AI tools.', HOODIE_L, 'flask'),
     ('5', 'ARCADE', 'Games: Roblox in Luau, Unity in C#, and puzzles for the browser.', PINK, 'stick'),
     ('4', 'STUDY', 'Study tools. Boba and Aloe sleep on the desk.', GOLD2, 'cat'),
-    ('3', 'GIFTS', 'Websites I made for my girlfriend.', '#ff5a7a', 'heart'),
+    ('3', 'GIFTS', 'Websites I made.', '#ff5a7a', 'heart'),
     ('2', 'ATELIER', 'Fashion: creative direction and styling.', PALE, 'hanger'),
     ('1', 'WORKSHOP', 'The tools, and where I used them.', MIST, 'hammer'),
     ('G', 'MAILROOM', 'Say hello.', ORANGE, 'mail'),

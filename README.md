@@ -72,7 +72,7 @@ My portfolio is a building you walk around, with the real demos inside it. **Thi
 
 <br>
 
-<img src="assets/floor-3.svg" width="100%" alt="Floor 3: Gifts. Websites I made for my girlfriend.">
+<img src="assets/floor-3.svg" width="100%" alt="Floor 3: Gifts. Websites I made.">
 
 > A Girlfriend's Day card with an ending she can play again. **[alone](https://lostsaf.github.io/?skip#/gifts/alone)**, a story you light yourself. And the very first **Written in Real Stars**, her name in the sky, which still has a note to her hidden in the code. The shop on floor 7 started here.
 
